@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fasilitas Sekolah - Darul Furqan</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">🏫 Darul Furqan</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="6-berita-pengumuman.html">Berita</a></li>
+                    <li class="nav-item"><a class="nav-link" href="7-galeri.html">Galeri</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="#">Fasilitas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="10-prestasi-sekolah.html">Prestasi</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-warning text-dark ms-2" href="2-ppdb-pendaftaran.html">Daftar PPDB</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="bg-primary text-white py-5">
+        <div class="container text-center">
+            <h1 class="display-4">Fasilitas Sekolah</h1>
+            <p class="lead">Sarana dan prasarana pendukung kegiatan belajar mengajar</p>
+        </div>
+    </section>
+
+    <!-- Fasilitas Utama -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Fasilitas Unggulan</h2>
+            <div class="row g-4">
+                <!-- Perpustakaan -->
+                <div class="col-lg-6">
+                    <div class="card h-100 shadow">
+                        <div class="row g-0">
+                            <div class="col-md-5">
+                                <img src="https://via.placeholder.com/400x300" class="img-fluid h-100" style="object-fit: cover;" alt="Perpustakaan">
+                            </div>
+                            <div class="col-md-7">
+                                <div class="card-body">
+                                    <h4 class="card-title"><i class="bi bi-book text-primary"></i> Perpustakaan Modern</h4>
+                                    <p class="card-text">Perpustakaan dengan koleksi lebih dari 10.000 buku, dilengkapi dengan sistem digital dan ruang baca yang nyaman.</p>
+                                    <ul class="list-unstyled">
+                                        <li><i class="bi bi-check-circle text-success"></i> 10.000+ Koleksi Buku</li>
+                                        <li><i class="bi bi-check-circle text-success"></i> E-Library System</li>
+                                        <li><i class="bi bi-check-circle text-success"></i> Ruang Baca AC</li>
+                                        <li><i class="bi bi-check-circle text-success"></i> WiFi Gratis</li>
+                                    </ul>
+                                    <button class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#fasilitasModal1">
+                                        <i class="bi bi-eye"></i> Lihat Detail
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lab Komputer -->
+                <div class="col-lg-6">
+                    <div class="card h-100 shadow">
+                        <div class="row g-0">
+                            <div class="col-md-5">
+                                <img src="https://via.placeholder.com/400x300" class="img-fluid h-100" style="object-fit: cover;" alt="Lab Komputer">
+                            </div>
+                            <div class="col-md-7">
+                                <div class="card-body">
+                                    <h4 class="card-title"><i class="bi bi-laptop text-primary"></i> Laboratorium Komputer</h4>
+                                    <p class="card-text">Lab komputer dengan 40 unit PC terbaru dan software pembelajaran modern untuk mendukung pembelajaran teknologi.</p>
+                                    <ul class="list-unstyled">
+                                        <li><i class="bi bi-check-circle text-success"></i> 40 Unit Komputer</li>
+                                        <li><i class="bi bi-check-circle text-success"></i> Software Terkini</li>
+                                        <li><i class="bi bi-check-circle text-success"></i> Internet Cepat</li>
+                                        <li><i class="bi bi-check-circle text-success"></i> Proyektor HD</li>
+                                    </ul>
+                                    <button class="btn btn-primary btn-sm">
+                                        <i class="bi bi-eye"></i> Lihat Detail
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lab IPA -->
+                <div class="col-lg-6">
+                    <div class="card h-100 shadow">
+                        <div class="row g-0">
+                            <div class="col-md-5">
+                                <img src="https://via.placeholder.com/400x300" class="img-fluid h-100" style="object-fit: cover;" alt="Lab IPA">
+                            </div>
+                            <div class="col-md-7">
+                                <div class="card-body">
+                                    <h4 class="card-title"><i class="bi bi-flask text-primary"></i> Laboratorium IPA</h4>
+                                    <p class="card-text">Laboratorium IPA lengkap dengan peralatan praktikum modern untuk pembelajaran Fisika, Kimia, dan Biologi.</p>
+                                    <ul class="list-unstyled">
+                                        <li><i class="bi bi-check-circle text-success"></i> Alat Praktikum Lengkap</li>
+                                        <li><i class="bi bi-check-circle text-success"></i> Standar Keamanan</li>
+                                        <li><i class="bi bi-check-circle text-success"></i> Ruang Ber-AC</li>
+                                        <li><i class="bi bi-check-circle text-success"></i> Teknisi Terlatih</li>
+                                    </ul>
+                                    <button class="btn btn-primary btn-sm">
+                                        <i class="bi bi-eye"></i> Lihat Detail
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lapangan Olahraga -->
+                <div class="col-lg-6">
+                    <div class="card h-100 shadow">
+                        <div class="row g-0">
+                            <div class="col-md-5">
+                                <img src="https://via.placeholder.com/400x300" class="img-fluid h-100" style="object-fit: cover;" alt="Lapangan">
+                            </div>
+                            <div class="col-md-7">
+                                <div class="card-body">
+                                    <h4 class="card-title"><i class="bi bi-trophy text-primary"></i> Lapangan Olahraga</h4>
+                                    <p class="card-text">Lapangan olahraga multifungsi untuk berbagai cabang olahraga seperti basket, voli, futsal, dan badminton.</p>
+                                    <ul class="list-unstyled">
+                                        <li><i class="bi bi-check-circle text-success"></i> Lapangan Basket</li>
+                                        <li><i class="bi bi-check-circle text-success"></i> Lapangan Voli</li>
+                                        <li><i class="bi bi-check-circle text-success"></i> Lapangan Futsal</li>
+                                        <li><i class="bi bi-check-circle text-success"></i> Lapangan Badminton</li>
+                                    </ul>
+                                    <button class="btn btn-primary btn-sm">
+                                        <i class="bi bi-eye"></i> Lihat Detail
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fasilitas Lainnya -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">Fasilitas Pendukung Lainnya</h2>
+            <div class="row g-4">
+                <div class="col-md-4 col-lg-3">
+                    <div class="card text-center h-100">
+                        <div class="card-body">
+                            <i class="bi bi-building fs-1 text-primary mb-3"></i>
+                            <h5 class="card-title">Ruang Kelas AC</h5>
+                            <p class="card-text small">24 ruang kelas ber-AC dengan kapasitas 30-35 siswa</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-3">
+                    <div class="card text-center h-100">
+                        <div class="card-body">
+                            <i class="bi bi-projector fs-1 text-primary mb-3"></i>
+                            <h5 class="card-title">Smart Class</h5>
+                            <p class="card-text small">Kelas dilengkapi proyektor dan sistem pembelajaran digital</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-3">
+                    <div class="card text-center h-100">
+                        <div class="card-body">
+                            <i class="bi bi-wifi fs-1 text-primary mb-3"></i>
+                            <h5 class="card-title">WiFi Campus</h5>
+                            <p class="card-text small">Akses internet cepat di seluruh area sekolah</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-3">
+                    <div class="card text-center h-100">
+                        <div class="card-body">
+                            <i class="bi bi-shop fs-1 text-primary mb-3"></i>
+                            <h5 class="card-title">Kantin Sehat</h5>
+                            <p class="card-text small">Kantin dengan menu makanan sehat dan bergizi</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-3">
+                    <div class="card text-center h-100">
+                        <div class="card-body">
+                            <i class="bi bi-hospital fs-1 text-primary mb-3"></i>
+                            <h5 class="card-title">Unit Kesehatan</h5>
+                            <p class="card-text small">UKS dengan tenaga medis dan obat-obatan lengkap</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-3">
+                    <div class="card text-center h-100">
+                        <div class="card-body">
+                            <i class="bi bi-megaphone fs-1 text-primary mb-3"></i>
+                            <h5 class="card-title">Aula Serbaguna</h5>
+                            <p class="card-text small">Aula berkapasitas 500 orang untuk berbagai acara</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-3">
+                    <div class="card text-center h-100">
+                        <div class="card-body">
+                            <i class="bi bi-music-note fs-1 text-primary mb-3"></i>
+                            <h5 class="card-title">Ruang Musik</h5>
+                            <p class="card-text small">Studio musik dengan alat musik lengkap dan kedap suara</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-3">
+                    <div class="card text-center h-100">
+                        <div class="card-body">
+                            <i class="bi bi-palette fs-1 text-primary mb-3"></i>
+                            <h5 class="card-title">Ruang Seni</h5>
+                            <p class="card-text small">Ruang khusus untuk kegiatan seni rupa dan kerajinan</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-3">
+                    <div class="card text-center h-100">
+                        <div class="card-body">
+                            <i class="bi bi-mosque fs-1 text-primary mb-3"></i>
+                            <h5 class="card-title">Musholla</h5>
+                            <p class="card-text small">Musholla ber-AC untuk kegiatan ibadah siswa</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-3">
+                    <div class="card text-center h-100">
+                        <div class="card-body">
+                            <i class="bi bi-bus-front fs-1 text-primary mb-3"></i>
+                            <h5 class="card-title">Bus Sekolah</h5>
+                            <p class="card-text small">Layanan antar jemput siswa dengan rute lengkap</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-3">
+                    <div class="card text-center h-100">
+                        <div class="card-body">
+                            <i class="bi bi-p-square fs-1 text-primary mb-3"></i>
+                            <h5 class="card-title">Parkir Luas</h5>
+                            <p class="card-text small">Area parkir luas dan aman untuk siswa dan tamu</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-3">
+                    <div class="card text-center h-100">
+                        <div class="card-body">
+                            <i class="bi bi-camera-video fs-1 text-primary mb-3"></i>
+                            <h5 class="card-title">CCTV 24 Jam</h5>
+                            <p class="card-text small">Sistem keamanan CCTV di seluruh area sekolah</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Virtual Tour -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Virtual Tour Sekolah</h2>
+            <div class="ratio ratio-16x9">
+                <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>
+            </div>
+            <p class="text-center mt-3">Lihat lebih dekat fasilitas sekolah kami melalui video virtual tour 360°</p>
+        </div>
+    </section>
+
+    <!-- Modal -->
+    <div class="modal fade" id="fasilitasModal1" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title">Perpustakaan Modern</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div id="carouselPerpus" class="carousel slide mb-3" data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="https://via.placeholder.com/800x400" class="d-block w-100" alt="Perpus 1">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="https://via.placeholder.com/800x400" class="d-block w-100" alt="Perpus 2">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="https://via.placeholder.com/800x400" class="d-block w-100" alt="Perpus 3">
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselPerpus" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselPerpus" data-bs-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                        </button>
+                    </div>
+                    <h5>Detail Fasilitas</h5>
+                    <p>Perpustakaan modern dengan koleksi lebih dari 10.000 buku mencakup berbagai bidang ilmu pengetahuan, sastra, dan referensi. Dilengkapi dengan sistem e-library yang memudahkan siswa untuk mencari dan meminjam buku secara digital.</p>
+                    <h6>Spesifikasi:</h6>
+                    <ul>
+                        <li>Luas: 200 m²</li>
+                        <li>Kapasitas: 100 siswa</li>
+                        <li>Koleksi: 10.000+ buku</li>
+                        <li>Fasilitas: AC, WiFi, Komputer Pencarian</li>
+                        <li>Jam Operasional: Senin-Jumat, 07:00-16:00</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>Darul Furqan</h5>
+                    <p>Jl. Pendidikan No. 123<br>Jakarta, Indonesia</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Kontak</h5>
+                    <p>
+                        <i class="bi bi-telephone"></i> (021) 12345678<br>
+                        <i class="bi bi-envelope"></i> info@yayasan.sch.id
+                    </p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Link Cepat</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="2-ppdb-pendaftaran.html" class="text-white">PPDB</a></li>
+                        <li><a href="6-berita-pengumuman.html" class="text-white">Berita</a></li>
+                        <li><a href="7-galeri.html" class="text-white">Galeri</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="bg-white">
+            <p class="text-center mb-0">&copy; 2024 Darul Furqan. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

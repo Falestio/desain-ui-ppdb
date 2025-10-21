@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Guru & Siswa - Darul Furqan</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">🏫 Darul Furqan</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="6-berita-pengumuman.html">Berita</a></li>
+                    <li class="nav-item"><a class="nav-link" href="7-galeri.html">Galeri</a></li>
+                    <li class="nav-item"><a class="nav-link" href="9-fasilitas-sekolah.html">Fasilitas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="10-prestasi-sekolah.html">Prestasi</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="#">Profil</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-warning text-dark ms-2" href="2-ppdb-pendaftaran.html">Daftar PPDB</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="bg-primary text-white py-5">
+        <div class="container text-center">
+            <h1 class="display-4">Profil Guru & Siswa</h1>
+            <p class="lead">Kenali lebih dekat tenaga pendidik dan siswa berprestasi kami</p>
+        </div>
+    </section>
+
+    <!-- Tabs -->
+    <section class="py-4 bg-light">
+        <div class="container">
+            <ul class="nav nav-tabs justify-content-center" role="tablist">
+                <li class="nav-item">
+                    <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#guru">Profil Guru</button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-link" data-bs-toggle="tab" data-bs-target="#siswa">Siswa Berprestasi</button>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Content -->
+    <section class="py-5">
+        <div class="container">
+            <div class="tab-content">
+                <!-- Tab Guru -->
+                <div class="tab-pane fade show active" id="guru">
+                    <div class="row mb-4">
+                        <div class="col-md-8">
+                            <input type="text" class="form-control" placeholder="Cari nama guru...">
+                        </div>
+                        <div class="col-md-4">
+                            <select class="form-select">
+                                <option value="">Semua Bidang</option>
+                                <option>Matematika</option>
+                                <option>IPA</option>
+                                <option>IPS</option>
+                                <option>Bahasa Indonesia</option>
+                                <option>Bahasa Inggris</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="row g-4">
+                        <!-- Guru 1 -->
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 shadow-sm">
+                                <img src="https://via.placeholder.com/400x400" class="card-img-top" alt="Guru">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">Budi Santoso, S.Pd, M.Pd</h5>
+                                    <p class="text-muted mb-2">Kepala Sekolah</p>
+                                    <span class="badge bg-primary mb-3">Pendidikan</span>
+                                    <hr>
+                                    <div class="text-start">
+                                        <p class="mb-1"><i class="bi bi-mortarboard text-primary"></i> S2 Manajemen Pendidikan</p>
+                                        <p class="mb-1"><i class="bi bi-briefcase text-primary"></i> Pengalaman: 20 Tahun</p>
+                                        <p class="mb-1"><i class="bi bi-envelope text-primary"></i> budi@yayasan.sch.id</p>
+                                    </div>
+                                    <button class="btn btn-primary btn-sm mt-3 w-100" data-bs-toggle="modal" data-bs-target="#guruModal1">
+                                        <i class="bi bi-eye"></i> Lihat Detail
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Guru 2 -->
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 shadow-sm">
+                                <img src="https://via.placeholder.com/400x400" class="card-img-top" alt="Guru">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">Siti Aminah, S.Pd</h5>
+                                    <p class="text-muted mb-2">Wakil Kepala Sekolah</p>
+                                    <span class="badge bg-success mb-3">Kurikulum</span>
+                                    <hr>
+                                    <div class="text-start">
+                                        <p class="mb-1"><i class="bi bi-mortarboard text-primary"></i> S1 Pendidikan</p>
+                                        <p class="mb-1"><i class="bi bi-briefcase text-primary"></i> Pengalaman: 15 Tahun</p>
+                                        <p class="mb-1"><i class="bi bi-envelope text-primary"></i> siti@yayasan.sch.id</p>
+                                    </div>
+                                    <button class="btn btn-primary btn-sm mt-3 w-100">
+                                        <i class="bi bi-eye"></i> Lihat Detail
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Guru 3 -->
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 shadow-sm">
+                                <img src="https://via.placeholder.com/400x400" class="card-img-top" alt="Guru">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">Ahmad Fauzi, S.Pd</h5>
+                                    <p class="text-muted mb-2">Guru Matematika</p>
+                                    <span class="badge bg-warning mb-3">Matematika</span>
+                                    <hr>
+                                    <div class="text-start">
+                                        <p class="mb-1"><i class="bi bi-mortarboard text-primary"></i> S1 Pendidikan Matematika</p>
+                                        <p class="mb-1"><i class="bi bi-briefcase text-primary"></i> Pengalaman: 10 Tahun</p>
+                                        <p class="mb-1"><i class="bi bi-envelope text-primary"></i> ahmad@yayasan.sch.id</p>
+                                    </div>
+                                    <button class="btn btn-primary btn-sm mt-3 w-100">
+                                        <i class="bi bi-eye"></i> Lihat Detail
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Guru 4 -->
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 shadow-sm">
+                                <img src="https://via.placeholder.com/400x400" class="card-img-top" alt="Guru">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">Rina Wati, S.Pd</h5>
+                                    <p class="text-muted mb-2">Guru Bahasa Indonesia</p>
+                                    <span class="badge bg-info mb-3">Bahasa Indonesia</span>
+                                    <hr>
+                                    <div class="text-start">
+                                        <p class="mb-1"><i class="bi bi-mortarboard text-primary"></i> S1 Bahasa Indonesia</p>
+                                        <p class="mb-1"><i class="bi bi-briefcase text-primary"></i> Pengalaman: 8 Tahun</p>
+                                        <p class="mb-1"><i class="bi bi-envelope text-primary"></i> rina@yayasan.sch.id</p>
+                                    </div>
+                                    <button class="btn btn-primary btn-sm mt-3 w-100">
+                                        <i class="bi bi-eye"></i> Lihat Detail
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Guru 5 -->
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 shadow-sm">
+                                <img src="https://via.placeholder.com/400x400" class="card-img-top" alt="Guru">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">Dedi Kurniawan, S.Pd</h5>
+                                    <p class="text-muted mb-2">Guru IPA</p>
+                                    <span class="badge bg-success mb-3">IPA</span>
+                                    <hr>
+                                    <div class="text-start">
+                                        <p class="mb-1"><i class="bi bi-mortarboard text-primary"></i> S1 Pendidikan IPA</p>
+                                        <p class="mb-1"><i class="bi bi-briefcase text-primary"></i> Pengalaman: 12 Tahun</p>
+                                        <p class="mb-1"><i class="bi bi-envelope text-primary"></i> dedi@yayasan.sch.id</p>
+                                    </div>
+                                    <button class="btn btn-primary btn-sm mt-3 w-100">
+                                        <i class="bi bi-eye"></i> Lihat Detail
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Guru 6 -->
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 shadow-sm">
+                                <img src="https://via.placeholder.com/400x400" class="card-img-top" alt="Guru">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">Lina Marlina, S.Pd</h5>
+                                    <p class="text-muted mb-2">Guru Bahasa Inggris</p>
+                                    <span class="badge bg-danger mb-3">Bahasa Inggris</span>
+                                    <hr>
+                                    <div class="text-start">
+                                        <p class="mb-1"><i class="bi bi-mortarboard text-primary"></i> S1 Bahasa Inggris</p>
+                                        <p class="mb-1"><i class="bi bi-briefcase text-primary"></i> Pengalaman: 9 Tahun</p>
+                                        <p class="mb-1"><i class="bi bi-envelope text-primary"></i> lina@yayasan.sch.id</p>
+                                    </div>
+                                    <button class="btn btn-primary btn-sm mt-3 w-100">
+                                        <i class="bi bi-eye"></i> Lihat Detail
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab Siswa -->
+                <div class="tab-pane fade" id="siswa">
+                    <h3 class="mb-4 text-center">Siswa Berprestasi</h3>
+                    <div class="row g-4">
+                        <!-- Siswa 1 -->
+                        <div class="col-md-6 col-lg-3">
+                            <div class="card text-center h-100">
+                                <img src="https://via.placeholder.com/300x300" class="card-img-top rounded-circle mx-auto mt-3" style="width: 150px; height: 150px;" alt="Siswa">
+                                <div class="card-body">
+                                    <h5 class="card-title">Ahmad Rizki Fauzan</h5>
+                                    <p class="text-muted mb-2">Kelas: IX A</p>
+                                    <span class="badge bg-warning text-dark mb-3"><i class="bi bi-trophy"></i> Juara 1 Olimpiade Matematika</span>
+                                    <hr>
+                                    <p class="small">Prestasi di bidang Matematika tingkat nasional tahun 2023</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Siswa 2 -->
+                        <div class="col-md-6 col-lg-3">
+                            <div class="card text-center h-100">
+                                <img src="https://via.placeholder.com/300x300" class="card-img-top rounded-circle mx-auto mt-3" style="width: 150px; height: 150px;" alt="Siswa">
+                                <div class="card-body">
+                                    <h5 class="card-title">Siti Nurhaliza</h5>
+                                    <p class="text-muted mb-2">Kelas: VIII B</p>
+                                    <span class="badge bg-warning text-dark mb-3"><i class="bi bi-trophy"></i> Juara 2 Karya Ilmiah</span>
+                                    <hr>
+                                    <p class="small">Lomba Karya Ilmiah Remaja tingkat provinsi tahun 2023</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Siswa 3 -->
+                        <div class="col-md-6 col-lg-3">
+                            <div class="card text-center h-100">
+                                <img src="https://via.placeholder.com/300x300" class="card-img-top rounded-circle mx-auto mt-3" style="width: 150px; height: 150px;" alt="Siswa">
+                                <div class="card-body">
+                                    <h5 class="card-title">Budi Prasetyo</h5>
+                                    <p class="text-muted mb-2">Kelas: IX C</p>
+                                    <span class="badge bg-warning text-dark mb-3"><i class="bi bi-trophy"></i> Juara 3 Debat Bahasa Inggris</span>
+                                    <hr>
+                                    <p class="small">Kompetisi Debat Bahasa Inggris tingkat kota tahun 2023</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Siswa 4 -->
+                        <div class="col-md-6 col-lg-3">
+                            <div class="card text-center h-100">
+                                <img src="https://via.placeholder.com/300x300" class="card-img-top rounded-circle mx-auto mt-3" style="width: 150px; height: 150px;" alt="Siswa">
+                                <div class="card-body">
+                                    <h5 class="card-title">Dewi Lestari</h5>
+                                    <p class="text-muted mb-2">Kelas: VII A</p>
+                                    <span class="badge bg-warning text-dark mb-3"><i class="bi bi-trophy"></i> Juara 1 Olimpiade IPA</span>
+                                    <hr>
+                                    <p class="small">Olimpiade Sains Nasional bidang IPA tahun 2023</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal Detail Guru -->
+    <div class="modal fade" id="guruModal1" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title">Profil Lengkap Guru</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-4 text-center">
+                            <img src="https://via.placeholder.com/300x300" class="img-fluid rounded-circle mb-3" alt="Guru">
+                        </div>
+                        <div class="col-md-8">
+                            <h4>Budi Santoso, S.Pd, M.Pd</h4>
+                            <p class="text-muted">Kepala Sekolah</p>
+                            <hr>
+                            <table class="table table-borderless">
+                                <tr>
+                                    <th width="150">Pendidikan</th>
+                                    <td>S2 Manajemen Pendidikan - Universitas Negeri Jakarta</td>
+                                </tr>
+                                <tr>
+                                    <th>Pengalaman</th>
+                                    <td>20 Tahun</td>
+                                </tr>
+                                <tr>
+                                    <th>Email</th>
+                                    <td>budi@yayasan.sch.id</td>
+                                </tr>
+                                <tr>
+                                    <th>Keahlian</th>
+                                    <td>Manajemen Pendidikan, Kepemimpinan, Pengembangan Kurikulum</td>
+                                </tr>
+                            </table>
+                            <h6>Riwayat Pendidikan:</h6>
+                            <ul>
+                                <li>S2 Manajemen Pendidikan - UNJ (2015)</li>
+                                <li>S1 Pendidikan - UNJ (2005)</li>
+                            </ul>
+                            <h6>Penghargaan:</h6>
+                            <ul>
+                                <li>Kepala Sekolah Berprestasi Tingkat Provinsi (2022)</li>
+                                <li>Guru Teladan Nasional (2018)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>Darul Furqan</h5>
+                    <p>Jl. Pendidikan No. 123<br>Jakarta, Indonesia</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Kontak</h5>
+                    <p>
+                        <i class="bi bi-telephone"></i> (021) 12345678<br>
+                        <i class="bi bi-envelope"></i> info@yayasan.sch.id
+                    </p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Link Cepat</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="2-ppdb-pendaftaran.html" class="text-white">PPDB</a></li>
+                        <li><a href="6-berita-pengumuman.html" class="text-white">Berita</a></li>
+                        <li><a href="7-galeri.html" class="text-white">Galeri</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="bg-white">
+            <p class="text-center mb-0">&copy; 2024 Darul Furqan. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
